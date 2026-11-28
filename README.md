@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _It takes half your life before you discover life is a do-it-yourself project._ - **Napoleon Hill**
+> **Frase del dia:** _High thoughts must have high language._ - **Aristophanes**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 27/11/2026 17:40 (UTC-3)
+Ultima actualizacion: 28/11/2026 16:31 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
