@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _My definition of success is control._ - **Kenneth Branagh**
+> **Frase del dia:** _He who knows how to wait need make no concessions._ - **Sigmund Freud**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 29/11/2026 16:54 (UTC-3)
+Ultima actualizacion: 30/11/2026 22:01 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
