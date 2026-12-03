@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _No se pudo obtener la frase hoy._
+> **Frase del dia:** _The greatest value of a picture is when it forces us to notice what we never expected to see._ - **John Tukey**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 02/12/2026 07:04 (UTC-3)
+Ultima actualizacion: 03/12/2026 11:27 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
