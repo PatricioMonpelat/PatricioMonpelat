@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _The greatest value of a picture is when it forces us to notice what we never expected to see._ - **John Tukey**
+> **Frase del dia:** _He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all._ - **Miguel de Cervantes**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 03/12/2026 11:27 (UTC-3)
+Ultima actualizacion: 04/12/2026 17:17 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
