@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _From morning till night, we should never rely on a single thing._ - **Huang Po**
+> **Frase del dia:** _A leader leads by example, not by force._ - **Sun Tzu**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 05/12/2026 16:51 (UTC-3)
+Ultima actualizacion: 06/12/2026 16:51 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
