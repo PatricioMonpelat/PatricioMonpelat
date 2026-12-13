@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes._ - **Andrew Carnegie**
+> **Frase del dia:** _To become what you are not, behave as you do not._ - **T.S. Eliot**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 12/12/2026 02:05 (UTC-3)
+Ultima actualizacion: 13/12/2026 00:54 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
