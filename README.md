@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _To become what you are not, behave as you do not._ - **T.S. Eliot**
+> **Frase del dia:** _A goal is a dream with a deadline._ - **Napoleon Hill**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 13/12/2026 00:54 (UTC-3)
+Ultima actualizacion: 14/12/2026 00:14 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
