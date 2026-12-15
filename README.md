@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _A goal is a dream with a deadline._ - **Napoleon Hill**
+> **Frase del dia:** _You are not only responsible for what you say, but also for what you do not say._ - **Martin Luther**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 14/12/2026 00:14 (UTC-3)
+Ultima actualizacion: 15/12/2026 06:28 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
