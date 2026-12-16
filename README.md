@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _You are not only responsible for what you say, but also for what you do not say._ - **Martin Luther**
+> **Frase del dia:** _A dream you dream alone is only a dream. A dream you dream together is reality._ - **Yoko Ono**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 15/12/2026 06:28 (UTC-3)
+Ultima actualizacion: 16/12/2026 02:33 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
