@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _A dream you dream alone is only a dream. A dream you dream together is reality._ - **Yoko Ono**
+> **Frase del dia:** _Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy._ - **Robert Kiyosaki**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 16/12/2026 17:46 (UTC-3)
+Ultima actualizacion: 17/12/2026 14:38 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
