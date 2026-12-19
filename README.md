@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _Start the day with love, spend the day with love, fill the day with love and end the day with love._ - **Sathya Sai Baba**
+> **Frase del dia:** _Others have seen what is and asked why. I have seen what could be and asked why not_ - **Pablo Picasso**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 18/12/2026 14:22 (UTC-3)
+Ultima actualizacion: 19/12/2026 13:30 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
