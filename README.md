@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _Health is the greatest of all possessions._ - **Jonathan Swift**
+> **Frase del dia:** _We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop._ - **Mother Teresa**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 20/12/2026 13:49 (UTC-3)
+Ultima actualizacion: 21/12/2026 17:47 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
