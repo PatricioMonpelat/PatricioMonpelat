@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop._ - **Mother Teresa**
+> **Frase del dia:** _Facts are the enemy of truth._ - **Miguel de Cervantes**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 21/12/2026 17:47 (UTC-3)
+Ultima actualizacion: 22/12/2026 15:44 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
