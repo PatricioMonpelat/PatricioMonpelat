@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _No se pudo obtener la frase hoy._
+> **Frase del dia:** _In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists._ - **Eric Hoffer**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 23/12/2026 15:39 (UTC-3)
+Ultima actualizacion: 24/12/2026 15:17 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
