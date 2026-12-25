@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists._ - **Eric Hoffer**
+> **Frase del dia:** _Change is hardest at the beginning, messiest in the middle and best at the end._ - **Robin Sharma**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 24/12/2026 15:17 (UTC-3)
+Ultima actualizacion: 25/12/2026 15:18 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
