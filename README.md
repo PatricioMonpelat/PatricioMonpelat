@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _Change is hardest at the beginning, messiest in the middle and best at the end._ - **Robin Sharma**
+> **Frase del dia:** _Preoccupied with a single leaf you won't see the tree._ - **Unknown**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 25/12/2026 15:18 (UTC-3)
+Ultima actualizacion: 26/12/2026 14:18 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
