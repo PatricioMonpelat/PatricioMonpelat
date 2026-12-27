@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _Preoccupied with a single leaf you won't see the tree._ - **Unknown**
+> **Frase del dia:** _It's your life-but only if you make it so._ - **Eleanor Roosevelt**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 26/12/2026 14:18 (UTC-3)
+Ultima actualizacion: 27/12/2026 14:46 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
