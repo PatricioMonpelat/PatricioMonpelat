@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _It is the power of thought that gives man power over nature._ - **Hans Christian Andersen**
+> **Frase del dia:** _The difference between winning and losing is most often not quitting._ - **Walt Disney**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 28/12/2026 18:58 (UTC-3)
+Ultima actualizacion: 29/12/2026 16:37 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
