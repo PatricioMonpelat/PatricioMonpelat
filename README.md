@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _The difference between winning and losing is most often not quitting._ - **Walt Disney**
+> **Frase del dia:** _Failure is feedback. Learn from it and move on._ - **Jack Butcher**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 29/12/2026 16:37 (UTC-3)
+Ultima actualizacion: 30/12/2026 20:23 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
