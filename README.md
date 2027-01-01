@@ -100,11 +100,11 @@ Here are some ideas to get you started:
 
 
 <!-- QUOTE_START -->
-> **Frase del dia:** _If the grass is greener on the other side, maybe that's because you're not taking good care of your grass._ - **Unknown**
+> **Frase del dia:** _Most people achieved their greatest success one step beyond what looked like their greatest failure._ - **Brian Tracy**
 <!-- QUOTE_END -->
 >
 > <!-- LAST_UPDATED_START -->
-Ultima actualizacion: 31/12/2026 16:30 (UTC-3)
+Ultima actualizacion: 01/01/2027 16:26 (UTC-3)
 <!-- LAST_UPDATED_END -->
 
 
